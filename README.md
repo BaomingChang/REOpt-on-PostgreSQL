@@ -73,7 +73,7 @@ Additionally, comparative visualizations of runtime and explainability metrics a
   <img src="/Results/stats/reqo_with_explanation_explanation_performance.png" alt="Explanation performance (PostgreSQL vs Reqo)" width="49%"/>
 </p>
 
-## REOpt: A Prototype Tool for Robust and Explainable Workload Optimization
+## REOpt-on-PostgreSQL (A Prototype Tool for Robust and Explainable Workload Optimization)
 REOpt is a demonstration system built upon the techniques introduced in Reqo. Its user interface appears as follows:
 
 Workload Optimizer:
@@ -89,4 +89,5 @@ Plan Analyzer:
 Plan Advisor:
 <p align="center">
   <img src="/Utils/UI/plan_advisor.JPG" alt="REOpt: Plan Advisor" width="80%"/>
+
 </p>
